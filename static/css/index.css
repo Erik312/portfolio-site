@@ -24,9 +24,10 @@ header{
 }
 
 #nav-logo{
-	height: 10rem;
+	height: 7rem;
 	width: auto;
 	margin-top:1em;
+	margin-left: 2em;
 }
 
 .nav-list{
@@ -39,16 +40,20 @@ header{
 	margin: 2em 2em;
 }
 
-.nav-list-item a{
-	color: darkgrey;
+.nav-list-item a{	
 	cursor: pointer;
 	font-family: Helvetica, Ariel, sans-serif;
 	font-size: 2rem;
 	transition: all 0.3s ease-in-out;
-}
-
-.nav-list-item a:hover{
-	color: firebrick;
+	background: repeating-linear-gradient(
+    45deg,
+    #fff,
+    #fff 12px,
+    #CF112B 12px,
+    #CF112B 30px
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 
@@ -68,11 +73,20 @@ header{
 }
 
 #spec-text{
-	color: white;
+	
 	text-align: center;
 	margin-top: 2em;
 	font-family: Helvetica,Ariel, sans-serif;
 	font-size: 1.1rem;
+	background: repeating-linear-gradient(
+    45deg,
+    #fff,
+    #fff 12px,
+    #CF112B 12px,
+    #CF112B 30px
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 #skills-title{
@@ -80,6 +94,7 @@ header{
 	font-family: Helvetica,Ariel, sans-serif;
 	font-size: 3rem;
 	text-decoration: underline;
+	
 }
 
 #skills-list{
@@ -92,9 +107,12 @@ header{
 	text-align: center;
 	display: inline-block;
 	padding: 0 3em;
-
 }
 
+#gift-box{
+	height: 50px;
+	width: auto;
+}
 
 
 
@@ -107,11 +125,19 @@ header{
 
 #projects-title{
 	padding-top:1em;
-	color: white;
 	text-align: center;
 	font-family: Helvetica, Ariel, sans-serif;
 	font-size: 3rem;
 	text-decoration:underline;
+	background: repeating-linear-gradient(
+    45deg,
+    #fff,
+    #fff 12px,
+    #CF112B 12px,
+    #CF112B 30px
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 
@@ -137,11 +163,23 @@ header{
 	height: 35rem;
 	width: 25rem;
 	background-color: white;
-	border: 1px solid black;
+	
 	border-radius: 10px;
 	box-shadow: 0 10px 30px rgba(0,0,0,0.25);
 	backdrop-filter: blur(10px);
 	transition: transform 0.3s ease;
+
+	border: 10px solid transparent;
+  border-image: repeating-linear-gradient(
+    45deg,
+    #d5013f, /* Red */
+    #d5013f 10px,
+    #ffffff 10px, /* White */
+    #ffffff 20px
+  ) 20;
+  /* Optional: Add rounded corners for the top hook */
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
 
 
 }
@@ -176,7 +214,7 @@ header{
 	display: inline-block;
 	border: .5em solid black;
 	border-radius: 1.5rem;
-	color:white;
+	color: white;
 	background-color: black;
 	padding: .5em .5em;
 	font-family: Helvetica, Ariel, sans-serif;
@@ -187,8 +225,6 @@ header{
 	transition:all .3s ease-in-out;
 	height: auto;
 	width: 75%;
-
-
 }
 
 .demo-button:hover{
@@ -232,6 +268,13 @@ header{
 	
 }
 
+#contact-tree{
+	height: 300px;
+	width: auto;
+	display: block;
+	margin: 0 auto;
+}
+
 #footer-div{
 	background-color: black;
 	width: 100%;
@@ -241,6 +284,42 @@ header{
 
 #footer-nav{
 	
+}
+
+
+.snow-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.snowflake {
+  position: absolute;
+  top: -15px;
+  left: var(--left);
+  width: var(--size);
+  height: var(--size);
+  background: white;
+  border-radius: 50%;
+  opacity: 0.9;
+  animation: fall var(--duration) linear infinite;
+  animation-delay: var(--delay);
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(110vh) translateX(20px); /* Slight drift */
+    opacity: 0;
+  }
 }
 
 
